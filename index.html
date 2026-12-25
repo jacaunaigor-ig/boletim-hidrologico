@@ -11322,6 +11322,7 @@ document.addEventListener('click', function(e){
     }catch(err){
       console.error("Supabase:",err);
       cloudStatus("Dados locais · Supabase indisponível","error");
+      setSyncHealth("error","Falha na sincronização — exibindo dados de "+(document.getElementById("data-atualizacao")?.textContent||"data anterior")+".");
       return false;
     }
   }
